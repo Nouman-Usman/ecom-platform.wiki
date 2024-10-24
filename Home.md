@@ -5,5 +5,5 @@
 - [Configuration](Configuration#configuration)
 - [Running the Application](Running-the-Application#running-the-application)
 - [Additional Setup](Additional_Setup#additional-setup)
-- [Testing](#testing)
+- [Testing](Testing#testing)
 - [Service Creation on Server](#service-creation-on-server)
