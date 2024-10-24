@@ -2,7 +2,7 @@
 
 - [Environment Setup](#environment-setup)
 - [Database Setup](#database-setup)
-- [Configuration](/Configuration#configuration)
+- [Configuration](Configuration#configuration)
 - [Running the Application](#running-the-application)
 - [Additional Setup](#additional-setup)
 - [Testing](#testing)
