@@ -1,4 +1,4 @@
-# Welcome to the E-commerce Platform Wiki! This wiki provides brief instructions to help you set up and run the application.
+# Welcome to the E-commerce Platform Wiki! This wiki provides brief instructions for setting up and running the application.
 
 - [Environment Setup](#environment-setup)
 - [Database Setup](#database-setup)
