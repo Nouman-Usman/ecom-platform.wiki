@@ -1,6 +1,6 @@
 # Welcome to the E-commerce Platform Wiki! This wiki provides brief instructions for setting up and running the application.
 
-- [Environment Setup](#environment-setup)
+- [Environment Setup](environment%E2%80%90setup#environment-setup)
 - [Database Setup](#database-setup)
 - [Configuration](Configuration#configuration)
 - [Running the Application](#running-the-application)
