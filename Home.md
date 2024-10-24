@@ -4,6 +4,6 @@
 - [Database Setup](database%E2%80%90setup#database-setup)
 - [Configuration](Configuration#configuration)
 - [Running the Application](Running-the-Application#running-the-application)
-- [Additional Setup](#additional-setup)
+- [Additional Setup](Additional_Setup#additional-setup)
 - [Testing](#testing)
 - [Service Creation on Server](#service-creation-on-server)
